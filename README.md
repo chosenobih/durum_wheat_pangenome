@@ -1,0 +1,3 @@
+Summary of analysis
+
+We extracted 21-mers from polished contigs and compared k-mers from each non-HiC genotype against all the genotypes with HiC data. The shared k-mers matrix is reported in the 'Durum_wheat_varities_shared_kmers_matrix_130825' file. The best match genotypes reported in the file were decided based on the genotype with the highest number of shared k-mers. During initial test runs, we compared the impact of extracting higher k-mers lengths (e.g. 64) and observed that the results of the best match genotype remained the same, so we decided to go with a k-mer length of 21. The k-mers comparison was performed using meryl v1.3. The script for the analysis is housed: https://github.com/chosenobih/durum_wheat_pangenome
